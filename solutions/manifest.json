@@ -1,5 +1,42 @@
 [
   {
+    "id": 1201,
+    "title": "Ugly Number III",
+    "slug": "ugly-number-iii",
+    "difficulty": "Medium",
+    "tags": [
+      "Math",
+      "Binary Search",
+      "Combinatorics",
+      "Number Theory",
+      "Least Common Multiple",
+      "Euclidean Algorithm",
+      "Greatest Common Divisor",
+      "Inclusion-Exclusion Principle"
+    ],
+    "date": "2026-12-01",
+    "url": "https://leetcode.com/problems/ugly-number-iii/",
+    "folder": "2026-12-01-ugly-number-iii",
+    "model_used": "openrouter/free",
+    "solved_at": "2026-12-01T14:38:58.365786+00:00",
+    "concept": "Optimal solution using Math, Binary Search",
+    "trick_english": "Identify constraints and formulate invariant before coding.",
+    "trick_hinglish": "Problem ko simplify karo aur step by step solve karo.",
+    "summary_english": "An ugly number is a positive integer that is divisible by `a`, `b`, or `c`. Given four integers `n`, `a`, `b`, and `c`, return the `n th ` ugly number . Example 1: ``` Input: n = 3, a = 2, b = 3, c = 5 Output: 4 Explanation: The ugly numbers are 2, 3",
+    "summary_hinglish": "Ugly Number III ka simple solution aur logic.",
+    "topics_needed": [
+      "Math",
+      "Binary Search",
+      "Combinatorics",
+      "Number Theory",
+      "Least Common Multiple",
+      "Euclidean Algorithm",
+      "Greatest Common Divisor",
+      "Inclusion-Exclusion Principle"
+    ],
+    "code_python": "import math\n\nclass Solution:\n    def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:\n        # Helper to compute LCM safely using GCD\n        def lcm(x: int, y: int) -> int:\n            return x // math.gcd(x, y) * y\n\n        # Precompute pairwise and triple LCMs for inclusion-exclusion\n        ab = lcm(a, b)\n        ac = lcm(a, c)\n        bc = lcm(b, c)\n        abc = lcm(ab, c)\n\n        # Count how many numbers <= x are divisible by a, b, or c\n        def count(x: int) -> int:\n            return (x // a + x // b + x // c\n                    - x // ab - x // ac - x // bc\n                    + x // abc)\n\n        # Binary search for the smallest x such that count(x) >= n\n        lo, hi = 1, 2 * 10**9  # result is guaranteed to be within [1, 2e9]\n        while lo < hi:\n            mid = (lo + hi) // 2\n            if count(mid) >= n:\n                hi = mid\n            else:\n                lo = mid + 1\n        return lo\n"
+  },
+  {
     "id": 3360,
     "title": "Stone Removal Game",
     "slug": "stone-removal-game",

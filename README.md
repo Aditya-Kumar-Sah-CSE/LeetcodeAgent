@@ -2,7 +2,7 @@
 
 [![Daily LeetCode Solver](https://github.com/Aditya-Kumar-Sah-CSE/LeetcodeAgent/actions/workflows/daily-solve.yml/badge.svg)](https://github.com/Aditya-Kumar-Sah-CSE/LeetcodeAgent/actions/workflows/daily-solve.yml)
 [![Deploy to GitHub Pages](https://github.com/Aditya-Kumar-Sah-CSE/LeetcodeAgent/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Aditya-Kumar-Sah-CSE/LeetcodeAgent/actions/workflows/deploy-pages.yml)
-[![Solutions Solved](https://img.shields.io/badge/Solutions%20Solved-18-6c63ff?style=for-the-badge&logo=leetcode)](solutions/manifest.json)
+[![Solutions Solved](https://img.shields.io/badge/Solutions%20Solved-19-6c63ff?style=for-the-badge&logo=leetcode)](solutions/manifest.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
 An intelligent, local-first **LeetCode AI Assistant & Automated Daily Problem Solver**.
@@ -17,15 +17,15 @@ An intelligent, local-first **LeetCode AI Assistant & Automated Daily Problem So
 ## 🚀 Latest Daily Challenge
 
 
-> **3360. Stone Removal Game** (Easy)  
-> 📅 **Date**: `2026-11-26`  
-> 🔗 [View on LeetCode](https://leetcode.com/problems/stone-removal-game/) · [View Solution Code](solutions/2026-11-26-stone-removal-game/solution.py) · [View Editorial](solutions/2026-11-26-stone-removal-game/README.md)
+> **1201. Ugly Number III** (Medium)  
+> 📅 **Date**: `2026-12-01`  
+> 🔗 [View on LeetCode](https://leetcode.com/problems/ugly-number-iii/) · [View Solution Code](solutions/2026-12-01-ugly-number-iii/solution.py) · [View Editorial](solutions/2026-12-01-ugly-number-iii/README.md)
 
 
 ### Progress Summary
 | Total Solved | Easy | Medium | Hard |
 |:---:|:---:|:---:|:---:|
-| **18** | 🟢 8 | 🟡 10 | 🔴 0 |
+| **19** | 🟢 8 | 🟡 11 | 🔴 0 |
 
 ---
 
@@ -33,6 +33,7 @@ An intelligent, local-first **LeetCode AI Assistant & Automated Daily Problem So
 
 | Date | Problem | Difficulty | Topics | Solution & Notes |
 |:---|:---|:---:|:---|:---|
+| 2026-12-01 | [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | ![Medium](https://img.shields.io/badge/-Medium-yellow?style=flat-square) | `Math`, `Binary Search`, `Combinatorics` | [Python](solutions/2026-12-01-ugly-number-iii/solution.py) · [Notes](solutions/2026-12-01-ugly-number-iii/README.md) |
 | 2026-11-26 | [3360. Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen?style=flat-square) | `Math`, `Simulation` | [Python](solutions/2026-11-26-stone-removal-game/solution.py) · [Notes](solutions/2026-11-26-stone-removal-game/README.md) |
 | 2026-11-24 | [3411. Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen?style=flat-square) | `Array`, `Math`, `Sliding Window` | [Python](solutions/2026-11-24-maximum-subarray-with-equal-products/solution.py) · [Notes](solutions/2026-11-24-maximum-subarray-with-equal-products/README.md) |
 | 2026-11-22 | [2124. Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen?style=flat-square) | `String` | [Python](solutions/2026-11-22-check-if-all-as-appears-before-all-bs/solution.py) · [Notes](solutions/2026-11-22-check-if-all-as-appears-before-all-bs/README.md) |

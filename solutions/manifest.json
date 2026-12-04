@@ -1,5 +1,30 @@
 [
   {
+    "id": 3884,
+    "title": "First Matching Character From Both Ends",
+    "slug": "first-matching-character-from-both-ends",
+    "difficulty": "Easy",
+    "tags": [
+      "Two Pointers",
+      "String"
+    ],
+    "date": "2026-12-04",
+    "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+    "folder": "2026-12-04-first-matching-character-from-both-ends",
+    "model_used": "openrouter/free",
+    "solved_at": "2026-12-04T13:24:35.699610+00:00",
+    "concept": "Optimal solution using Two Pointers, String",
+    "trick_english": "Identify constraints and formulate invariant before coding.",
+    "trick_hinglish": "Problem ko simplify karo aur step by step solve karo.",
+    "summary_english": "You are given a string `s` of length `n` consisting of lowercase English letters. Return the smallest index `i` such that `s[i] == s[n - i - 1]`. If no such index exists, return -1. Example 1: Input: s = \"abcacbd\" Output: 1 Explanation: At index `i =",
+    "summary_hinglish": "First Matching Character From Both Ends ka simple solution aur logic.",
+    "topics_needed": [
+      "Two Pointers",
+      "String"
+    ],
+    "code_python": "class Solution:\n    def firstMatchingIndex(self, s: str) -> int:\n        left, right = 0, len(s) - 1\n        while left <= right:\n            if s[left] == s[right]:\n                return left\n            left += 1\n            right -= 1\n        return -1\n"
+  },
+  {
     "id": 1201,
     "title": "Ugly Number III",
     "slug": "ugly-number-iii",

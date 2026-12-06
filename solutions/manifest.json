@@ -1,5 +1,38 @@
 [
   {
+    "id": 2097,
+    "title": "Valid Arrangement of Pairs",
+    "slug": "valid-arrangement-of-pairs",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Depth-First Search",
+      "Graph Theory",
+      "Eulerian Circuit",
+      "Eulerian Path",
+      "Semi-Eulerian Graph"
+    ],
+    "date": "2026-12-06",
+    "url": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+    "folder": "2026-12-06-valid-arrangement-of-pairs",
+    "model_used": "openrouter/free",
+    "solved_at": "2026-12-06T06:05:59.035107+00:00",
+    "concept": "Optimal solution using Array, Depth-First Search",
+    "trick_english": "Identify constraints and formulate invariant before coding.",
+    "trick_hinglish": "Problem ko simplify karo aur step by step solve karo.",
+    "summary_english": "You are given a 0-indexed 2D integer array `pairs` where `pairs[i] = [start i , end i ]`. An arrangement of `pairs` is valid if for every index `i` where `1 <= i < pairs.length`, we have `end i-1 == start i `. Return any valid arrangement of `pairs`.",
+    "summary_hinglish": "Valid Arrangement of Pairs ka simple solution aur logic.",
+    "topics_needed": [
+      "Array",
+      "Depth-First Search",
+      "Graph Theory",
+      "Eulerian Circuit",
+      "Eulerian Path",
+      "Semi-Eulerian Graph"
+    ],
+    "code_python": "class Solution:\n    def validArrangement(self, pairs: list[list[int]]) -> list[list[int]]:\n        from collections import defaultdict\n        import sys\n        sys.setrecursionlimit(10**6)\n\n        # build adjacency list: node -> list of (next_node, edge_index)\n        adj = defaultdict(list)\n        degree = defaultdict(int)          # out-degree - in-degree\n        for idx, (a, b) in enumerate(pairs):\n            adj[a].append((b, idx))\n            degree[a] += 1\n            degree[b] -= 1\n\n        # find the start node of the Eulerian path\n        start = None\n        for node, d in degree.items():\n            if d > 0:          # out-degree > in-degree\n                start = node\n                break\n        if start is None:      # all degrees balanced -> any node with outgoing edges\n            start = next(node for node in adj if adj[node])\n\n        # reverse each adjacency list so we can pop from the end (O(1))\n        for node in adj:\n            adj[node].reverse()\n\n        res = []               # will store edge indices in reverse order\n\n        def dfs(v: int):\n            while adj[v]:\n                w, idx = adj[v].pop()   # take an edge\n                dfs(w)\n                res.append(idx)         # add edge after exploring its endpoint\n\n        dfs(start)\n\n        # reverse the collected indices to obtain the correct order\n        order = res[::-1]\n        return [pairs[i] for i in order]\n"
+  },
+  {
     "id": 3884,
     "title": "First Matching Character From Both Ends",
     "slug": "first-matching-character-from-both-ends",

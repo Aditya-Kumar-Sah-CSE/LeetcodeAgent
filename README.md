@@ -2,7 +2,7 @@
 
 [![Daily LeetCode Solver](https://github.com/Aditya-Kumar-Sah-CSE/LeetcodeAgent/actions/workflows/daily-solve.yml/badge.svg)](https://github.com/Aditya-Kumar-Sah-CSE/LeetcodeAgent/actions/workflows/daily-solve.yml)
 [![Deploy to GitHub Pages](https://github.com/Aditya-Kumar-Sah-CSE/LeetcodeAgent/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Aditya-Kumar-Sah-CSE/LeetcodeAgent/actions/workflows/deploy-pages.yml)
-[![Solutions Solved](https://img.shields.io/badge/Solutions%20Solved-20-6c63ff?style=for-the-badge&logo=leetcode)](solutions/manifest.json)
+[![Solutions Solved](https://img.shields.io/badge/Solutions%20Solved-21-6c63ff?style=for-the-badge&logo=leetcode)](solutions/manifest.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
 An intelligent, local-first **LeetCode AI Assistant & Automated Daily Problem Solver**.
@@ -17,15 +17,15 @@ An intelligent, local-first **LeetCode AI Assistant & Automated Daily Problem So
 ## 🚀 Latest Daily Challenge
 
 
-> **3884. First Matching Character From Both Ends** (Easy)  
-> 📅 **Date**: `2026-12-04`  
-> 🔗 [View on LeetCode](https://leetcode.com/problems/first-matching-character-from-both-ends/) · [View Solution Code](solutions/2026-12-04-first-matching-character-from-both-ends/solution.py) · [View Editorial](solutions/2026-12-04-first-matching-character-from-both-ends/README.md)
+> **2097. Valid Arrangement of Pairs** (Hard)  
+> 📅 **Date**: `2026-12-06`  
+> 🔗 [View on LeetCode](https://leetcode.com/problems/valid-arrangement-of-pairs/) · [View Solution Code](solutions/2026-12-06-valid-arrangement-of-pairs/solution.py) · [View Editorial](solutions/2026-12-06-valid-arrangement-of-pairs/README.md)
 
 
 ### Progress Summary
 | Total Solved | Easy | Medium | Hard |
 |:---:|:---:|:---:|:---:|
-| **20** | 🟢 9 | 🟡 11 | 🔴 0 |
+| **21** | 🟢 9 | 🟡 11 | 🔴 1 |
 
 ---
 
@@ -33,6 +33,7 @@ An intelligent, local-first **LeetCode AI Assistant & Automated Daily Problem So
 
 | Date | Problem | Difficulty | Topics | Solution & Notes |
 |:---|:---|:---:|:---|:---|
+| 2026-12-06 | [2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | ![Hard](https://img.shields.io/badge/-Hard-red?style=flat-square) | `Array`, `Depth-First Search`, `Graph Theory` | [Python](solutions/2026-12-06-valid-arrangement-of-pairs/solution.py) · [Notes](solutions/2026-12-06-valid-arrangement-of-pairs/README.md) |
 | 2026-12-04 | [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen?style=flat-square) | `Two Pointers`, `String` | [Python](solutions/2026-12-04-first-matching-character-from-both-ends/solution.py) · [Notes](solutions/2026-12-04-first-matching-character-from-both-ends/README.md) |
 | 2026-12-01 | [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | ![Medium](https://img.shields.io/badge/-Medium-yellow?style=flat-square) | `Math`, `Binary Search`, `Combinatorics` | [Python](solutions/2026-12-01-ugly-number-iii/solution.py) · [Notes](solutions/2026-12-01-ugly-number-iii/README.md) |
 | 2026-11-26 | [3360. Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen?style=flat-square) | `Math`, `Simulation` | [Python](solutions/2026-11-26-stone-removal-game/solution.py) · [Notes](solutions/2026-11-26-stone-removal-game/README.md) |
@@ -52,7 +53,6 @@ An intelligent, local-first **LeetCode AI Assistant & Automated Daily Problem So
 | 2026-10-30 | [3970. Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | ![Medium](https://img.shields.io/badge/-Medium-yellow?style=flat-square) | `String`, `Graph Theory`, `Heap (Priority Queue)` | [Python](solutions/2026-10-30-shortest-path-with-at-most-k-consecutive-identical-characters/solution.py) · [Notes](solutions/2026-10-30-shortest-path-with-at-most-k-consecutive-identical-characters/README.md) |
 | 2026-10-28 | [3882. Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | ![Medium](https://img.shields.io/badge/-Medium-yellow?style=flat-square) | `Array`, `Dynamic Programming`, `Bit Manipulation` | [Python](solutions/2026-10-28-minimum-xor-path-in-a-grid/solution.py) · [Notes](solutions/2026-10-28-minimum-xor-path-in-a-grid/README.md) |
 | 2026-10-26 | [3619. Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | ![Medium](https://img.shields.io/badge/-Medium-yellow?style=flat-square) | `Array`, `Depth-First Search`, `Breadth-First Search` | [Python](solutions/2026-10-26-count-islands-with-total-value-divisible-by-k/solution.py) · [Notes](solutions/2026-10-26-count-islands-with-total-value-divisible-by-k/README.md) |
-| 2026-10-25 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | ![Easy](https://img.shields.io/badge/-Easy-brightgreen?style=flat-square) | `Array`, `Hash Table` | [Python](solutions/2026-10-25-two-sum/solution.py) · [Notes](solutions/2026-10-25-two-sum/README.md) |
 
 *See full index in [`solutions/manifest.json`](solutions/manifest.json).*
 
